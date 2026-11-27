@@ -1,0 +1,6 @@
+{
+  "name": "SnapPDF",
+  "description": "Convert PDFs to JPEGs, images to PDF, compress files, and merge or split pages with a warm illustrated UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

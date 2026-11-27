@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SnapPDF</string>
+    <string name="app_tagline">PDF &amp; JPEG Studio</string>
+    <string name="tab_pdf_to_jpg">PDF → JPG</string>
+    <string name="tab_jpg_to_pdf">JPG → PDF</string>
+    <string name="tab_compress">Compress</string>
+    <string name="tab_organize">Merge &amp; Split</string>
+    <string name="bg_illustration_desc">Illustrated village street background</string>
+    <string name="pick_pdf">Choose PDF File</string>
+    <string name="pick_images">Choose Photos / JPEGs</string>
+    <string name="convert_now">Convert Now</string>
+    <string name="save_to_gallery">Save to Gallery</string>
+    <string name="save_pdf_as">Save PDF</string>
+    <string name="share_files">Share</string>
+    <string name="clear_selection">Reset</string>
+</resources>
